@@ -133,7 +133,7 @@ body.sub.nav-guard .topnav-guard{opacity:1;pointer-events:auto;}
   .icon-btn{width:32px;height:32px;}
   .icon-btn img{width:20px;height:20px;}
 
-  #main .poster-ko,#main .poster-en,#main .poster-menu .poster-link{color:#000!important;}
+  #main .poster-text .poster-en,#main .poster-text .poster-ko,#main .poster-menu .poster-link{color:#000!important;}
   
   /* ✅ 핵심: 모바일에서는 scale로 줄이지 말고 '진짜 폭'으로 맞추기 (오른쪽 여백 해결) */
   .page{transform:none;width:100%;margin:0;padding:88px 18px 70px;}
