@@ -131,8 +131,6 @@ body.sub.nav-guard .topnav-guard{opacity:1;pointer-events:auto;}
   .icon-btn{width:32px;height:32px;}
   .icon-btn img{width:20px;height:20px;}
 
-  #main .poster-text .poster-en,#main .poster-text .poster-ko,#main .poster-menu .poster-link{color:#000!important;}
-  
   /* ✅ 핵심: 모바일에서는 scale로 줄이지 말고 '진짜 폭'으로 맞추기 (오른쪽 여백 해결) */
   .page{transform:none;width:100%;margin:0;padding:88px 18px 70px;}
 
@@ -238,8 +236,8 @@ body.sub.nav-guard .topnav-guard{opacity:1;pointer-events:auto;}
 @media (max-width:600px) and (hover:none) and (pointer:coarse) and (any-hover:none) and (any-pointer:coarse) {
   .bg-main{background:url(images/main1-mobile.jpg) center/contain no-repeat;background-color:#111111;}
   .bg-sub{background:url(images/main1-mobile.jpg) center/cover no-repeat;}
+  #main .poster-text .poster-en,#main .poster-text .poster-ko,#main .poster-menu .poster-link{color:#000!important;}
 }
-
 /* 데스크탑 */
 @media (min-width:901px){
   .profile-right .info{font-size:inherit;}
