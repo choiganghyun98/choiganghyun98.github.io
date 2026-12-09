@@ -234,8 +234,8 @@ body.sub.nav-guard .topnav-guard{opacity:1;pointer-events:auto;}
 
 .bg-sub{filter:blur(18px);}
 
-/* 아이폰 등 작은 모바일 기기에서만 모바일 배경 사용 */
-@media (max-width:900px) and (hover:none) and (pointer:coarse) and (orientation:portrait) and (max-device-width:600px) {
+/* 아이폰에서만 모바일 배경 이미지 사용 */
+@media (hover:none) and (pointer:coarse) and (max-device-width:600px) {
   .bg-main{background:url(images/main1-mobile.jpg) center/contain no-repeat;background-color:#111111;}
   .bg-sub{background:url(images/main1-mobile.jpg) center/cover no-repeat;}
 }
