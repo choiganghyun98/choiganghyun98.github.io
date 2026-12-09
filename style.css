@@ -126,8 +126,8 @@ body.sub.nav-guard .topnav-guard{opacity:1;pointer-events:auto;}
   .poster{justify-content:flex-end;align-items:flex-start;padding-top:70px;padding-right:18px;text-align:right;}
   .poster-text{align-items:flex-end;transform:none;}
   .poster-en{font-size:12px;font-weight:500;line-height:1.5;margin-bottom:8px;letter-spacing:.14em;}
-  .poster-ko{font-size:36px;font-weight:500;line-height:1.2;margin:12px 0 16px;letter-spacing:.12em;}
-  .poster-link{font-size:11px;font-weight:500;line-height:1.6;}
+  .poster-ko{font-size:36px;font-weight:600;line-height:1.2;margin:12px 0 16px;letter-spacing:.12em;}
+  .poster-link{font-size:11px;font-weight:600;line-height:1.6;}
   .poster-menu{gap:12px;}
   .poster-icons{top:16px;right:18px;gap:10px;}
   .icon-btn{width:32px;height:32px;}
