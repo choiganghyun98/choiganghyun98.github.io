@@ -132,6 +132,8 @@ body.sub.nav-guard .topnav-guard{opacity:1;pointer-events:auto;}
   .poster-icons{top:16px;right:18px;gap:10px;}
   .icon-btn{width:32px;height:32px;}
   .icon-btn img{width:20px;height:20px;}
+
+  #main .poster-ko,#main .poster-en,#main .poster-menu .poster-link{color:#000!important;}
   
   /* ✅ 핵심: 모바일에서는 scale로 줄이지 말고 '진짜 폭'으로 맞추기 (오른쪽 여백 해결) */
   .page{transform:none;width:100%;margin:0;padding:88px 18px 70px;}
@@ -183,7 +185,6 @@ body.sub.nav-guard .topnav-guard{opacity:1;pointer-events:auto;}
   #contact .page{transform:none !important;transform-origin:top left !important;min-height:100vh !important;display:flex !important;flex-direction:column !important;justify-content:center !important;}
   .contact{margin-top:34px;align-items:flex-start;gap:10px;font-size:16px;line-height:1.9;letter-spacing:.03em;text-align:left;}
   
-  #contact .contact,#contact .contact a{color:#000!important;}
   /* 라이트박스는 그대로 */
   .video-wrap{margin-top:46px;}
   .video-title{font-size:15px;}
