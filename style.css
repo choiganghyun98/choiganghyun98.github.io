@@ -121,8 +121,6 @@ body.sub.nav-guard .topnav-guard{opacity:1;pointer-events:auto;}
   body{overflow:hidden;}
 
   /* 모바일 메인 포스터 */
-  .bg-main{background:url(images/main1-mobile.jpg) center/contain no-repeat;background-color:#111111;}
-  .bg-sub{background:url(images/main1-mobile.jpg) center/cover no-repeat;}
   .poster{justify-content:flex-end;align-items:flex-start;padding-top:70px;padding-right:18px;text-align:right;}
   .poster-text{align-items:flex-end;transform:none;}
   .poster-en{font-size:12px;font-weight:500;line-height:1.5;margin-bottom:8px;letter-spacing:.14em;}
@@ -235,6 +233,12 @@ body.sub.nav-guard .topnav-guard{opacity:1;pointer-events:auto;}
 .profile-right .info{font-size:13px;}
 
 .bg-sub{filter:blur(18px);}
+
+/* 아이폰 등 작은 모바일 기기에서만 모바일 배경 사용 */
+@media (max-width:900px) and (hover:none) and (pointer:coarse) and (orientation:portrait) and (max-device-width:600px) {
+  .bg-main{background:url(images/main1-mobile.jpg) center/contain no-repeat;background-color:#111111;}
+  .bg-sub{background:url(images/main1-mobile.jpg) center/cover no-repeat;}
+}
 
 /* 데스크탑 */
 @media (min-width:901px){
